@@ -32,8 +32,3 @@ I run design work through six stages: **Understand → Define → Diverge → Co
 - When something is unknown, the agent flags it instead of guessing.
 - A person signs off before the next stage starts.
 
-## Next
-
-A race through a product's navigation: start on one page, reach another, and lose points for every wrong click.
-
-If you try a game with your team, open an issue on its repo and tell me how it went.
